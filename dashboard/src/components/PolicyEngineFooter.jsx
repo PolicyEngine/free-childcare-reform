@@ -60,7 +60,7 @@ export default function PolicyEngineFooter() {
             nuffieldfoundation.org
           </a>
         </p>
-        <p className="m-0 text-[13px] text-white/70">
+        <p className="m-0 text-[13px] text-white opacity-70">
           &copy; {new Date().getFullYear()} PolicyEngine
         </p>
       </div>
